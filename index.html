@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cab Alarm</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🚕 Cab Alarm</h1>
+    <p class="subtitle">Wake up 1 hour before your cab time</p>
+    
+    <div class="input-group">
+      <label for="cabTime">What time is your cab?</label>
+      <input type="time" id="cabTime" required>
+    </div>
+    
+    <div class="alarm-info">
+      <p style="color: #666; font-size: 14px;">Your alarm will ring at:</p>
+      <div class="alarm-time" id="alarmTime">--:--</div>
+      <p style="color: #666; font-size: 12px;" id="countdown"></p>
+    </div>
+    
+    <button class="set-btn" id="setAlarm">Set Alarm</button>
+    <button class="cancel-btn" id="cancelAlarm">Cancel Alarm</button>
+    
+    <div class="status" id="status"></div>
+    
+    <div class="limitations">
+      <h3>⚠️ Browser Alarm Limitations:</h3>
+      <ul>
+        <li>Keep this browser tab OPEN</li>
+        <li>Don't close the browser</li>
+        <li>Keep your device unlocked or charging</li>
+        <li>Browser alarms may not work if tab is inactive for too long</li>
+        <li>For reliable alarms, use your device's native alarm app</li>
+      </ul>
+    </div>
+  </div>
+  
+  <div class="alarm-screen" id="alarmScreen">
+    <h2>⏰ WAKE UP!</h2>
+    <p style="font-size: 32px;">Time to get ready!</p>
+    <div class="shake-instruction">
+      <p>📱 Shake your phone to stop</p>
+      <p style="font-size: 16px; margin-top: 10px;">or</p>
+    </div>
+    <button class="stop-btn" id="stopAlarm">Stop Alarm</button>
+  </div>
+<script src="scripts.js"></script>
+  
+</body>
+</html>
